@@ -1,0 +1,16 @@
+[project]
+name = "decorator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.128.0",
+    "langchain>=1.2.4",
+    "matplotlib>=3.10.8",
+    "opencv-python>=4.12.0.88",
+    "python-multipart>=0.0.21",
+    "resources>=0.0.1",
+    "templating>=0.5.0",
+    "uvicorn>=0.40.0",
+]
